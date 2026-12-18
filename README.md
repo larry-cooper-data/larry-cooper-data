@@ -2,10 +2,11 @@
 
 **Senior Data Engineer** · SQL · ETL/ELT data pipelines · healthcare claims data
 
-Nearly 10 years at UnitedHealth Group working with healthcare claims data. I build and maintain the
-Oracle and SQL Server tables, views, stored procedures and scheduled jobs the claims data runs on,
-validate and reconcile data between systems, tune slow queries, and automate manual work.
-I'm also building small ETL processes in Snowflake as my organization moves to it.
+14 years in healthcare systems and data: 10 at UnitedHealth Group with claims, eligibility, membership
+and quality data, and four before that on Ministry Health Care projects, including a legacy-to-athenaNet
+patient data migration. I build and tune the stored procedures, tables, views and automated processes my
+department's data runs on, in Oracle and SQL Server, and I've worked in a production Snowflake environment
+for about a year as the organization migrates to it.
 
 ### Featured project
 
@@ -20,6 +21,7 @@ gate, dbt models and tests, Type 2 member history, and role-based access with co
 - **SQL:** PL/SQL, T-SQL, stored procedures, materialized views, analytic functions, query tuning
 - **Pipelines:** ETL/ELT, batch and incremental loads, MERGE, scheduling and orchestration, dbt
 - **Data quality:** validation, reconciliation, automated checks, HIPAA and PHI/PII handling
+- **Healthcare:** claims, eligibility and membership, HEDIS, HL7, Rhapsody Integration Engine, ICD-10, athenaNet
 - **Also:** Python scripting, Git/GitHub
 
 [LinkedIn](https://www.linkedin.com/in/larry-cooper-32ba01406)
