@@ -3,10 +3,10 @@
 **Senior Data Engineer** · SQL · ETL/ELT data pipelines · healthcare claims data
 
 14 years in healthcare systems and data: 10 at UnitedHealth Group with claims, eligibility, membership
-and quality data, and four before that on Ministry Health Care projects, including a legacy-to-athenaNet
-patient data migration. I build and tune the stored procedures, tables, views and automated processes my
-department's data runs on, in Oracle and SQL Server, and I've worked in a production Snowflake environment
-for about a year as the organization migrates to it.
+and quality data, and nearly 4 earlier on Ministry Health Care projects, including a legacy-to-athenaNet
+patient data migration. I build and tune the stored procedures, tables, views and automated processes
+behind my department's data, mainly in Oracle and also in SQL Server. I use Snowflake daily at work, with
+about a year in the production environment, as the organization migrates to it.
 
 ### Featured project
 
